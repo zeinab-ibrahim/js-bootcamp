@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Learn JavaScript</title>
+    <script>
+    //1
+      /*  الكود دا مش هيشتغل
+      لان هنا هو هيبدأ قراءة كود الاسكريبت الاول قبل كود ال html فهو مش شايف العنصر اصلا
+      
+      */
+      document.getElementById("el").style.color = "red";
+    </script>
+    <script>
+      /*  الكود دا هيشتغل
+      لان onload دي معناها ان الكود دا هيتنفذ بعد ما الصفحة تحمل
+      */
+      window.onload = function () {
+        document.getElementById("el").style.color = "red";
+      };
+    </script>
+  </head>
+  <body>
+    <h1 id="el">Page Title</h1>
+    <script>
+      /*  الكود دا هيشتغل
+        لان الscript هتتنفذ بعد كود ال html فهيبقي شايف العنصر
+      */
+      document.getElementById("el").style.color = "red";
+    
+  //2
+      let x = document.createElement("h1")
+            x.textContent = "Elzero"
+            x.style.color = "blue"
+            x.style.fontSize="80px"
+            x.style.textAlign="center"
+            x.style.fontFamily= "Arial"
+            x.style.fontWeight="bold"
+
+    document.body.appendChild(x)
+  
+  //3
+    console.log("%cElzero %cweb %cschool" , "color:red; font-size: 40px" , "color:green ; font-weight:bold ; font-size: 40px" , "background:blue; font-size: 40px")
+  
+  //4
+  console.group("Group 1");
+        console.log("Message One");
+        console.log("Message Two");
+            console.group("Child Group");
+              console.log("Message One");
+              console.log("Message Two");
+            console.groupEnd();
+                console.group("Grad Child Group");
+                  console.log("Message One");
+                  console.log("Message Two");
+                console.groupEnd();
+  console.groupEnd();
+
+  console.group("Group 2");
+    console.log("Message One");
+    console.log("Message Two");
+  console.groupEnd()
+    
+
+  //5
+    console.table(["Elzero" , "Ahmed" , "Sameh" , "Gamal" , "Aya"])
+
+  //6
+    blabla;
+    /*console.log("Iam In Console");
+    document.write("Iam In Page"); */
+
+    ( function(){
+      return;  
+          console.log("Iam In Console");
+          document.write("Iam In Page");
+  })();
+
+  throw new Error("stop execution");
+    console.log("Iam In Console");
+    document.write("Iam In Page");
+    </script>
+  </body>
+</html>

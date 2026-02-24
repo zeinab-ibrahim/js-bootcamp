@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 2 -->
+     <div id="elzero">object</div>
+    <script>
+        //1
+        let NumberOne = 10
+        let NumberTwo = 20
+
+// Ouput
+console.log(NumberOne +""+NumberTwo); // Normal Concatenate => 1020
+console.log(typeof(NumberOne+""+NumberTwo)); // Normal Concatenate => String
+console.log(`${NumberOne}${NumberTwo}`); // Template Literals Way => 1020
+console.log(typeof(`${NumberOne}${NumberTwo}`)); // Template Literals Way => String
+
+ console.log(NumberTwo+"\n"+ NumberOne);
+/*
+  Normal Concatenate
+  20
+  10
+*/
+
+console.log(`${NumberTwo}\n${NumberOne}`);
+/*
+  Template Literals Way
+  20
+  10
+*/
+        //2
+        console.log(elzero.innerHTML); // object
+        console.log(typeof elzero); // object
+
+        //3
+        console.log("`I'm In\n \\\\\n Love \\\\ \"\"\" \'\'\'\n ++ With ++\n \\ \"\"\" \\ \"\"\" \n \"\"JavaScript\"\"\``")
+
+        //4
+        let a = 21;
+        let b = 20;
+        let c=`_${b}${a}`
+        console.log(`_${a}${c.repeat(3)}_${b}_`); // _21_2021_2021_2021_20_
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//(23-26)
+//1
+console.log(1e2*1e3); // 100000
+console.log(100*100*10); // 100000
+console.log(Math.max(200,300,100000)); // 100000
+console.log(parseInt("100000")); // 100000
+console.log(1_000_00); // 100000
+console.log(2e5/2); // 100000
+console.log(Math.pow(10,5)); // 100000
+console.log(Math.round(100000.3)); // 100000
+console.log(Math.ceil(99999.2)); // 100000
+console.log(Math.floor(100000.1)); // 100000
+console.log(Number("100000"));
+console.log(+"100000");
+
+//2
+console.log(-Number.MIN_SAFE_INTEGER);
+
+3//
+console.log(Number.MAX_SAFE_INTEGER.toString().length);
+
+//4
+let myVar = "100.56789 Views";
+console.log(parseInt(myVar)); // 100
+console.log(parseFloat(parseFloat(myVar).toFixed(2)));
+5//
+let int = 10;
+console.log(+(Number.isInteger(int))+ (Number.isInteger(int))); // 2
+//6
+let flt = 10.4;
+console.log(Math.round(flt)); // 10
+console.log(Math.floor(flt));//10
+console.log(Number(flt.toFixed(0)));//10
+console.log(Math.trunc(flt));
+console.log(~~flt);
+console.log(parseInt(flt));
+//7
+console.log(Math.floor(Math.random() * 5)); 
+
+    </script> 
+</body>
+</html>
